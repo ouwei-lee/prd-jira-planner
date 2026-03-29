@@ -1,0 +1,57 @@
+project:
+  key: "demo-project"
+  name: ""
+  repo_path: ""
+  active_role: ""
+  team_roles: []
+  role_preferences:
+    default_view: "role"
+    show_blockers_first: true
+    show_handoff_first: true
+  release_window:
+    start: ""
+    end: ""
+  notes: ""
+
+tasks:
+  - id: "TASK-001"
+    epic: ""
+    story: ""
+    title: ""
+    status: "todo"
+    owner: ""
+    owner_role: ""
+    collaborator_roles: []
+    planned_day: ""
+    commit_type: "feat"
+    priority: "P1"
+    estimate: "1d"
+    acceptance_criteria: []
+    dependencies: []
+    blocked_by: []
+    handoff_to: []
+    handoff_notes: ""
+    commits: []
+    commit_message: ""
+    notes: ""
+    jira_key: ""
+
+daily_log:
+  - date: ""
+    focus: ""
+    role: ""
+    completed_task_ids: []
+    planned_task_ids: []
+    git_commits:
+      - sha: ""
+        date: ""
+        subject: ""
+        task_id: ""
+    jira_updates: []
+    summary: ""
+
+weekly_reports:
+  - week_of: ""
+    this_week_completed: []
+    role_views: []
+    source_task_ids: []

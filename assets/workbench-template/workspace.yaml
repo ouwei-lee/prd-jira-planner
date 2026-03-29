@@ -1,0 +1,18 @@
+root_mode: true
+active_project: ""
+
+projects:
+  - key: "demo-project"
+    name: ""
+    repo_path: ""
+    ledger_path: "projects/demo-project.yaml"
+    status: "active"
+    tags: []
+
+quarterly_reports:
+  - quarter: "2026Q1"
+    report_path: "reports/quarterly/2026Q1.md"
+
+yearly_summaries:
+  - year: "2026"
+    report_path: "reports/yearly/2026.md"
