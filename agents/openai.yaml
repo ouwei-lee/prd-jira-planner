@@ -1,4 +1,4 @@
 interface:
   display_name: "PRD Jira 规划器"
   short_description: "拆解 PRD，生成任务、计划与 Jira 内容"
-  default_prompt: "使用 $prd-jira-planner 把这份 PRD 或 Jira 活动整理成 Epic、Story、Task 拆解、按天执行计划、Jira 可用结构化数据，或周五周报。默认用中文输出，保留必要英文技术字段。"
+  default_prompt: "使用 $prd-jira-planner 把这份 PRD 整理成需求拆解、工时估算、Jira 可用结构化数据、前端日程安排、提测清单，以及周报或绩效总结。默认按前端个人模式、用中文输出，保留必要英文技术字段。"

@@ -9,6 +9,14 @@ projects:
     status: "active"
     tags: []
 
+weekly_reports:
+  - week_of: "2026-03-30"
+    report_path: "reports/weekly/2026-03-30.md"
+
+performance_reports:
+  - period: "2026-01-01_to_2026-03-31"
+    report_path: "reports/performance/2026-01-01_to_2026-03-31.md"
+
 quarterly_reports:
   - quarter: "2026Q1"
     report_path: "reports/quarterly/2026Q1.md"

@@ -2,8 +2,9 @@ project:
   key: "demo-project"
   name: ""
   repo_path: ""
-  active_role: ""
-  team_roles: []
+  active_role: "frontend"
+  team_roles:
+    - "frontend"
   role_preferences:
     default_view: "role"
     show_blockers_first: true
@@ -33,6 +34,8 @@ tasks:
     handoff_notes: ""
     commits: []
     commit_message: ""
+    impact_notes: []
+    performance_tags: []
     notes: ""
     jira_key: ""
 
@@ -52,6 +55,19 @@ daily_log:
 
 weekly_reports:
   - week_of: ""
+    report_scope: "project"
+    projects: []
     this_week_completed: []
     role_views: []
+    source_task_ids: []
+
+performance_summaries:
+  - period: ""
+    report_scope: "project"
+    projects: []
+    role: "frontend"
+    key_deliveries: []
+    project_impact: []
+    collaboration: []
+    process_improvements: []
     source_task_ids: []
